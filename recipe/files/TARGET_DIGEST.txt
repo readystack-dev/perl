@@ -1,0 +1,9 @@
+image_manifest_digest=sha256:9ed666b7541b622a0fc4c00ae1854f9749536d1e068303ecae89e49224ca2d32
+config_digest=sha256:94dfa95d931482ed865f0cfbbea3b358d1297714b182afadd72340383d2b778b
+tag=readystack/perl:5.44.0-CE-ubuntu24.04-r5
+probe_port=80
+probe_path=/
+probe_timeout=180
+probe_exec=perl -e 'exit 0'
+verify_boot=skip
+verify_boot_reason=this image is a language runtime with no long-running service; the digest match above proves the rebuild, and `docker run --rm <image> perl -v` runs it

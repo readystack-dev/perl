@@ -1,0 +1,84 @@
+{
+  "apt_refresh": [
+    {
+      "min_version": "2.8.4ubuntu0.1",
+      "package": "apt",
+      "reason": "CVE-2026-109518: apt 2.8.3 -> 2.8.4ubuntu0.1"
+    },
+    {
+      "min_version": "2.8.4ubuntu0.1",
+      "package": "libapt-pkg6.0t64",
+      "reason": "CVE-2026-109518: libapt-pkg6.0t64 2.8.3 -> 2.8.4ubuntu0.1"
+    },
+    {
+      "min_version": "10.42-4ubuntu2.2",
+      "package": "libpcre2-8-0",
+      "reason": "CVE-2026-103111, CVE-2026-86145, CVE-2026-89156, CVE-2026-89157 \u2026: libpcre2-8-0 10.42-4ubuntu2.1 -> 10.42-4ubuntu2.2"
+    }
+  ],
+  "build_method": "source-rebuild-c",
+  "chain_id": 1154,
+  "dep_bumps": [],
+  "expected_residuals": [],
+  "images": [
+    {
+      "digest": "sha256:9c7f200c07e3d4a03e7249d2c16bf66a51120fb876aa2242cf31451412543289",
+      "ref": "ubuntu:24.04",
+      "role": "builder"
+    },
+    {
+      "digest": "sha256:9c7f200c07e3d4a03e7249d2c16bf66a51120fb876aa2242cf31451412543289",
+      "ref": "ubuntu:24.04",
+      "role": "offline_builder"
+    },
+    {
+      "digest": "sha256:9c7f200c07e3d4a03e7249d2c16bf66a51120fb876aa2242cf31451412543289",
+      "ref": "ubuntu:24.04",
+      "role": "base"
+    }
+  ],
+  "mod_replaces": [],
+  "runtime_packages": [
+    "ca-certificates",
+    "libssl3t64",
+    "zlib1g",
+    "libcrypt1",
+    "make",
+    "netbase",
+    "tzdata"
+  ],
+  "schema": "kitforge.toolchain_lock.v1",
+  "slug": "perl",
+  "source": {
+    "build_cmds": [
+      "printf \"cf_time='%s'\\n\" \"$(LC_ALL=C date -u -d @$SOURCE_DATE_EPOCH)\" > config.over && sh Configure -des -Dprefix=/opt/perl -Dvendorprefix=/opt/perl -Duseshrplib -Dman1dir=none -Dman3dir=none -Dcf_by=readystack -Dcf_email=root@localhost -Dperladmin=root@localhost -Dmyhostname=localhost -Dmydomain=.localdomain -Dmyuname=linux -Dosvers=generic",
+      "make -j\"$(nproc)\"",
+      "make test_prep && cd t && LD_LIBRARY_PATH=/src PERL_SKIP_TTY_TEST=1 TEST_JOBS=\"$(nproc)\" ./perl harness base/*.t comp/*.t op/*.t re/*.t uni/*.t",
+      "make install",
+      "export PATH=/opt/perl/bin:$PATH PERL_MM_USE_DEFAULT=1 && mkdir -p /tmp/cpan && cd /tmp/cpan && for t in Net-SSLeay-1.96 IO-Socket-SSL-2.099; do tar xzf /src/readystack-cpan/$t.tar.gz && (cd $t && perl Makefile.PL INSTALLMAN1DIR=none INSTALLMAN3DIR=none && make && make install NO_PERLLOCAL=1) || exit 1; done",
+      "tar xzf /src/readystack-cpan/App-cpanminus-1.7049.tar.gz -C /tmp/cpan && /opt/perl/bin/perl -pe 's{^#!perl$}{#!/opt/perl/bin/perl} if $. == 1; s{http://(www\\.cpan\\.org|backpan\\.perl\\.org|cpan\\.metacpan\\.org|fastapi\\.metacpan\\.org|cpanmetadb\\.plackperl\\.org)}{https://$1}g; s{try_lwp=>1}{try_lwp=>0}g' /tmp/cpan/App-cpanminus-1.7049/bin/cpanm > /opt/perl/bin/cpanm && chmod 0755 /opt/perl/bin/cpanm && ! grep -Eq 'http://(www\\.cpan\\.org|backpan\\.perl\\.org|cpan\\.metacpan\\.org|fastapi\\.metacpan\\.org|cpanmetadb\\.plackperl\\.org)' /opt/perl/bin/cpanm && /opt/perl/bin/cpanm --version"
+    ],
+    "build_packages": [
+      "build-essential",
+      "libssl-dev",
+      "zlib1g-dev",
+      "ca-certificates",
+      "curl"
+    ],
+    "build_system": "make",
+    "builder_image": "ubuntu:24.04",
+    "commit": "e634cc838fb1785dfafb5d13b52807ea16b5c52c",
+    "commit_epoch": 1783955925,
+    "install_prefix": "/opt/perl",
+    "ref": "v5.44.0",
+    "repo": "https://github.com/Perl/perl5",
+    "source_date_epoch": 1795161181,
+    "source_date_epoch_basis": "release-cut",
+    "source_date_epoch_provenance": "the time release 5.44.0-CE-ubuntu24.04-r5 was cut (2026-11-20T07:53:01Z), by scripts/retarget.py --rev-bump: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit e634cc838fb1, dated 2026-07-13T15:18:45Z (source.commit_epoch).",
+    "source_prep": [
+      "mkdir -p readystack-cpan && cd readystack-cpan && curl -fsSLO https://cpan.metacpan.org/authors/id/M/MI/MIYAGAWA/App-cpanminus-1.7049.tar.gz && curl -fsSLO https://cpan.metacpan.org/authors/id/C/CH/CHRISN/Net-SSLeay-1.96.tar.gz && curl -fsSLO https://cpan.metacpan.org/authors/id/S/SU/SULLR/IO-Socket-SSL-2.099.tar.gz && printf '%s  %s\\n' b9ffb88e62a06aa91bd7d5a28ef6bdbb942608aea90e3969aa29b33640035214 App-cpanminus-1.7049.tar.gz ab213691685fb2a576c669cbc8d9266f8165a31563ad15b7c4030b94adfc0753 Net-SSLeay-1.96.tar.gz a0be800ff4852b1567ee5500e772417ad7a360abff80c01b5b875c15d44be832 IO-Socket-SSL-2.099.tar.gz | sha256sum -c -"
+    ],
+    "vendored_deps": true
+  },
+  "version": "5.44.0"
+}

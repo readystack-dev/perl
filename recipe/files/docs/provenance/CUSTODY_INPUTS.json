@@ -1,0 +1,17 @@
+{
+  "schema": "kitforge.custody_inputs.v1",
+  "slug": "perl",
+  "repo": "https://github.com/Perl/perl5",
+  "ref": "v5.44.0",
+  "commit": "e634cc838fb1785dfafb5d13b52807ea16b5c52c",
+  "edition": "CE",
+  "ce_audit": {
+    "ce_only": true,
+    "ee_dirs_found": [],
+    "ee_stripped": [],
+    "allowlisted_benign_paths": [],
+    "method": "top-3-level dir scan, .git excluded, precise EE name match, strategy allowlist applied",
+    "note": "EE forks are separate products \u2014 never packaged. CE-only is pillar #1. allowlisted_benign_paths are OSS-repo artifacts named 'enterprise', NOT EE code.",
+    "rechecked_at": "package_archive"
+  }
+}

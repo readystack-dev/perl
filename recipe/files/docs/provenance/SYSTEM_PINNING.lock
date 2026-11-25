@@ -1,0 +1,7 @@
+ca-certificates
+libssl3t64
+zlib1g
+libcrypt1
+make
+netbase
+tzdata
