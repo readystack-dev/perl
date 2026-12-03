@@ -17,22 +17,22 @@
     }
   ],
   "build_method": "source-rebuild-c",
-  "chain_id": 1154,
+  "chain_id": 1407,
   "dep_bumps": [],
   "expected_residuals": [],
   "images": [
     {
-      "digest": "sha256:9c7f200c07e3d4a03e7249d2c16bf66a51120fb876aa2242cf31451412543289",
+      "digest": "sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2",
       "ref": "ubuntu:24.04",
       "role": "builder"
     },
     {
-      "digest": "sha256:9c7f200c07e3d4a03e7249d2c16bf66a51120fb876aa2242cf31451412543289",
+      "digest": "sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2",
       "ref": "ubuntu:24.04",
       "role": "offline_builder"
     },
     {
-      "digest": "sha256:9c7f200c07e3d4a03e7249d2c16bf66a51120fb876aa2242cf31451412543289",
+      "digest": "sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2",
       "ref": "ubuntu:24.04",
       "role": "base"
     }
@@ -72,9 +72,9 @@
     "install_prefix": "/opt/perl",
     "ref": "v5.44.0",
     "repo": "https://github.com/Perl/perl5",
-    "source_date_epoch": 1795161181,
+    "source_date_epoch": 1796194233,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release 5.44.0-CE-ubuntu24.04-r5 was cut (2026-11-20T07:53:01Z), by scripts/retarget.py --rev-bump: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit e634cc838fb1, dated 2026-07-13T15:18:45Z (source.commit_epoch).",
+    "source_date_epoch_provenance": "the time release 5.44.0-CE-ubuntu24.04-r6 was cut (2026-12-02T06:50:33Z), by scripts/retarget.py --rev-bump: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit e634cc838fb1, dated 2026-07-13T15:18:45Z (source.commit_epoch).",
     "source_prep": [
       "mkdir -p readystack-cpan && cd readystack-cpan && curl -fsSLO https://cpan.metacpan.org/authors/id/M/MI/MIYAGAWA/App-cpanminus-1.7049.tar.gz && curl -fsSLO https://cpan.metacpan.org/authors/id/C/CH/CHRISN/Net-SSLeay-1.96.tar.gz && curl -fsSLO https://cpan.metacpan.org/authors/id/S/SU/SULLR/IO-Socket-SSL-2.099.tar.gz && printf '%s  %s\\n' b9ffb88e62a06aa91bd7d5a28ef6bdbb942608aea90e3969aa29b33640035214 App-cpanminus-1.7049.tar.gz ab213691685fb2a576c669cbc8d9266f8165a31563ad15b7c4030b94adfc0753 Net-SSLeay-1.96.tar.gz a0be800ff4852b1567ee5500e772417ad7a360abff80c01b5b875c15d44be832 IO-Socket-SSL-2.099.tar.gz | sha256sum -c -"
     ],
