@@ -14,10 +14,15 @@
       "min_version": "10.42-4ubuntu2.2",
       "package": "libpcre2-8-0",
       "reason": "CVE-2026-103111, CVE-2026-86145, CVE-2026-89156, CVE-2026-89157 \u2026: libpcre2-8-0 10.42-4ubuntu2.1 -> 10.42-4ubuntu2.2"
+    },
+    {
+      "min_version": "2.39-0ubuntu8.13",
+      "package": "libc6",
+      "reason": "CVE-2026-136270: libc6 2.39-0ubuntu8.12 -> 2.39-0ubuntu8.13"
     }
   ],
   "build_method": "source-rebuild-c",
-  "chain_id": 1407,
+  "chain_id": 1574,
   "dep_bumps": [],
   "expected_residuals": [],
   "images": [
@@ -72,9 +77,9 @@
     "install_prefix": "/opt/perl",
     "ref": "v5.44.0",
     "repo": "https://github.com/Perl/perl5",
-    "source_date_epoch": 1796194233,
+    "source_date_epoch": 1796848635,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release 5.44.0-CE-ubuntu24.04-r6 was cut (2026-12-02T06:50:33Z), by scripts/retarget.py --rev-bump: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit e634cc838fb1, dated 2026-07-13T15:18:45Z (source.commit_epoch).",
+    "source_date_epoch_provenance": "the time release 5.44.0-CE-ubuntu24.04-r7 was cut (2026-12-09T20:37:15Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit e634cc838fb1, dated 2026-07-13T15:18:45Z (source.commit_epoch).",
     "source_prep": [
       "mkdir -p readystack-cpan && cd readystack-cpan && curl -fsSLO https://cpan.metacpan.org/authors/id/M/MI/MIYAGAWA/App-cpanminus-1.7049.tar.gz && curl -fsSLO https://cpan.metacpan.org/authors/id/C/CH/CHRISN/Net-SSLeay-1.96.tar.gz && curl -fsSLO https://cpan.metacpan.org/authors/id/S/SU/SULLR/IO-Socket-SSL-2.099.tar.gz && printf '%s  %s\\n' b9ffb88e62a06aa91bd7d5a28ef6bdbb942608aea90e3969aa29b33640035214 App-cpanminus-1.7049.tar.gz ab213691685fb2a576c669cbc8d9266f8165a31563ad15b7c4030b94adfc0753 Net-SSLeay-1.96.tar.gz a0be800ff4852b1567ee5500e772417ad7a360abff80c01b5b875c15d44be832 IO-Socket-SSL-2.099.tar.gz | sha256sum -c -"
     ],
