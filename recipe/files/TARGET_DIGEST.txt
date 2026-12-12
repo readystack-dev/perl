@@ -1,6 +1,6 @@
-image_manifest_digest=sha256:9a7918964354bc414078421aae441a6e37fd238136e014e944729aa2c4798c01
-config_digest=sha256:04b447fb5b027de9054a85c326e6bd004749473446f750132272acc3c3b9f7e9
-tag=readystack/perl:5.44.0-CE-ubuntu24.04-r7
+image_manifest_digest=sha256:ce16d08631fc725d85240310a27ea19b7b8cedb038c583e4a4a34468a7d8b50b
+config_digest=sha256:43214131e9f0b4ca8fcadcbeff6baf5d758985f136fef0e37912d930252c372d
+tag=readystack/perl:5.44.0-CE-ubuntu24.04-r8
 probe_port=80
 probe_path=/
 probe_timeout=180
