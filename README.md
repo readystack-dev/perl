@@ -9,8 +9,10 @@
 The offline build kit for the Docker image `readystack/perl:5.44.0-CE-ubuntu24.04-r8`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
 
 - Release: [5.44.0-CE-ubuntu24.04-r8](https://github.com/readystack-dev/perl/releases/tag/5.44.0-CE-ubuntu24.04-r8)
-- Image: [`docker.io/readystack/perl:5.44.0-CE-ubuntu24.04-r8`](https://hub.docker.com/r/readystack/perl/tags), manifest digest `sha256:50415b17cb7d0c262126a134beb76a00ffbf0ddfea790592780f1e34e39ab41c`
+- Image: [`docker.io/readystack/perl:5.44.0-CE-ubuntu24.04-r8`](https://hub.docker.com/r/readystack/perl/tags), manifest digest `sha256:ce16d08631fc725d85240310a27ea19b7b8cedb038c583e4a4a34468a7d8b50b`
 - Product page: https://readystack.dev/products/perl
+- Source and build recipe: https://readystack.dev/products/perl/recipe
+- Build trail: https://readystack.dev/products/perl/trail/5.44.0-CE-ubuntu24.04-r8
 - Defects: this repository's Issues (defects recorded from 25 November 2026 on) and https://readystack.dev/defects.html?product=perl
 
 ## The image
@@ -26,6 +28,12 @@ Perl is a general-purpose programming language, first built for text manipulatio
 A typical use: An administrator needs to pull errors out of large server logs every night and mail a summary. A short Perl script reads the logs, matches the lines with regular expressions, counts them per service and writes the report, using modules from CPAN for anything it does not do itself.
 
 From the upstream project's own description: https://www.perl.org/about.html, https://github.com/Perl/perl5.
+
+## This release
+
+- Base: Ubuntu 24.04.
+
+The current grade, measured again every day, is on https://readystack.dev/products/perl.
 
 Perl is distributed under its upstream licence (Artistic-1.0-Perl OR GPL-1.0-or-later); the kit contains upstream's source under that licence, and each vendored component under its own.
 
