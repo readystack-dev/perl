@@ -1,11 +1,11 @@
 {
  "schema": "readystack.recipe.v1",
  "slug": "perl",
- "tag": "5.44.0-CE-ubuntu24.04-r8",
- "tarball": "ReadyStack-perl-5.44.0-CE-ubuntu24.04-r8.tar.gz",
- "tarball_sha256": "e9f21c1ce81046214ef81fd5d2c629baa3e973da9ae8512b20f07891feee5690",
- "kit_root": "5.44.0-CE-ubuntu24.04-r8",
- "generated_at": "2026-12-12T14:15:28Z",
+ "tag": "5.44.0-CE-ubuntu24.04-r9",
+ "tarball": "ReadyStack-perl-5.44.0-CE-ubuntu24.04-r9.tar.gz",
+ "tarball_sha256": "048869cc6e1fb42ff8d26c346fa3d35eb0e08c4436658ad16ab7737b0da4ac67",
+ "kit_root": "5.44.0-CE-ubuntu24.04-r9",
+ "generated_at": "2026-12-16T06:38:32Z",
  "generator": "KitForge release/recipe_publish.py",
  "dockerfile": "Dockerfile.offline.pinned",
  "build_script": "BUILD_OFFLINE.sh",
@@ -39,33 +39,33 @@
   ],
   "bases": [
    {
-    "ref": "ubuntu:24.04@sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2",
+    "ref": "ubuntu:24.04@sha256:71ce974fca8456629225ce15108a7d8907a5a24da3afc1d45936d043dbf0d8eb",
     "image": "ubuntu:24.04",
-    "digest": "sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2"
+    "digest": "sha256:71ce974fca8456629225ce15108a7d8907a5a24da3afc1d45936d043dbf0d8eb"
    }
   ],
   "toolchain": {
    "buildkit": "moby/buildkit:v0.31.2",
    "buildkit_image_digest": "sha256:e0e67ea9c4bb07bdef683e29f70f3b623d1eb9c82274a9ec04e6bb0511449fb0",
    "builder_images": [
-    "ubuntu:24.04@sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2"
+    "ubuntu:24.04@sha256:71ce974fca8456629225ce15108a7d8907a5a24da3afc1d45936d043dbf0d8eb"
    ]
   },
   "build_method": "source-rebuild-c",
-  "source_date_epoch": 1797082043,
-  "source_date_epoch_utc": "2026-12-12T13:27:23Z",
+  "source_date_epoch": 1797396556,
+  "source_date_epoch_utc": "2026-12-16T04:49:16Z",
   "target": {
-   "image_manifest_digest": "sha256:ce16d08631fc725d85240310a27ea19b7b8cedb038c583e4a4a34468a7d8b50b",
-   "config_digest": "sha256:43214131e9f0b4ca8fcadcbeff6baf5d758985f136fef0e37912d930252c372d",
-   "image": "readystack/perl:5.44.0-CE-ubuntu24.04-r8"
+   "image_manifest_digest": "sha256:ae4cfd6db13d6eaaa64baf59069eb6ffd0ef611316f2b790d792e001021f72db",
+   "config_digest": "sha256:81a6b8b603752fc2a6c91dc423cc2dbcc8e36856533f33adfec758d02d7658b1",
+   "image": "readystack/perl:5.44.0-CE-ubuntu24.04-r9"
   },
-  "checksummed_files": 14084
+  "checksummed_files": 14066
  },
  "files": [
   {
    "path": "BASES.tsv",
    "size": 121,
-   "sha256": "e6eaa7706a36a5c9aa8002f3140117ff08845d2fa429a14d8ecd70be121aaa8a",
+   "sha256": "66a32e82dabed188b5868c6b2560d363539855a8f28eeaa36397cd18845cb2f2",
    "lines": 1,
    "public": "full"
   },
@@ -79,9 +79,9 @@
   },
   {
    "path": "CHECKSUMS.sha256",
-   "size": 1738215,
-   "sha256": "06886c95265e1768fdf978291c104d46de2e6a8350a8091f46a931a8397d4fb0",
-   "lines": 14084,
+   "size": 1735990,
+   "sha256": "b1d23c98f8d6a1f397f234fa09fee531af98e39bfa0a860d886c46effb6cd98b",
+   "lines": 14066,
    "public": "account",
    "stored": "gzip"
   },
@@ -95,21 +95,21 @@
   {
    "path": "Dockerfile",
    "size": 5096,
-   "sha256": "8856796d2d7caa97841c36e94253071fcdb8fadfe1e0cbae2e17d07ed2be9b3b",
+   "sha256": "41695523dd3c9e422626dca4b11f0834887b48498b745c3b835fccf0c920fcae",
    "lines": 53,
    "public": "account"
   },
   {
    "path": "Dockerfile.offline",
    "size": 5096,
-   "sha256": "8856796d2d7caa97841c36e94253071fcdb8fadfe1e0cbae2e17d07ed2be9b3b",
+   "sha256": "41695523dd3c9e422626dca4b11f0834887b48498b745c3b835fccf0c920fcae",
    "lines": 53,
    "public": "account"
   },
   {
    "path": "Dockerfile.offline.pinned",
    "size": 5096,
-   "sha256": "8856796d2d7caa97841c36e94253071fcdb8fadfe1e0cbae2e17d07ed2be9b3b",
+   "sha256": "41695523dd3c9e422626dca4b11f0834887b48498b745c3b835fccf0c920fcae",
    "lines": 53,
    "public": "preview",
    "preview_lines": 24
@@ -117,44 +117,44 @@
   {
    "path": "Dockerfile.vendor",
    "size": 2503,
-   "sha256": "d31c0ebf4f322623fa6545fa1e96ce9ec2132eb0ca3919a132fca0a44da7c65f",
+   "sha256": "6ea73ebad63b7005c39f1474af88d71d0201c05a3b7f8dd0320607e46cb4389e",
    "lines": 26,
    "public": "account"
   },
   {
    "path": "FILE_MODES.tsv",
-   "size": 942160,
-   "sha256": "dc098afcd1aca33eef0230ae4ef003e5fbedf778dc4fa680e0226549958eb2ce",
-   "lines": 16115,
+   "size": 941087,
+   "sha256": "7bcdf34c00ab7110f651ab645fd9d7cc1677808144a9ebe548ee83b4f17fc9db",
+   "lines": 16097,
    "public": "account",
    "stored": "gzip"
   },
   {
    "path": "MANIFEST.txt",
-   "size": 780533,
-   "sha256": "b5f07a8edf920a1084427f2a5826bb123d4dee50b5788c525be9d5c0699eca5a",
-   "lines": 14086,
+   "size": 779532,
+   "sha256": "068a5395e56849f9878b0225f03d72344d2c9734a45ad9cf876647b579051752",
+   "lines": 14068,
    "public": "account",
    "stored": "gzip"
   },
   {
    "path": "README.md",
    "size": 3445,
-   "sha256": "f9c4180f3fae0ff214fdbfdf131c0233c5d736e2a95a0c548fcae3e9f84629ff",
+   "sha256": "0d639b27b77747b27463c6d61f0dd03e3418fff915d56868933632169be06eff",
    "lines": 41,
    "public": "account"
   },
   {
    "path": "SOURCE_DATE_EPOCH.txt",
    "size": 11,
-   "sha256": "3624992158e602cd7f8923bd3aa25788120954c9c2f9e70834ae92098f27bd4a",
+   "sha256": "abcb42f4391087738a7c5a06028694e5d3727a0a451b9619af919c88d60f4b8c",
    "lines": 1,
    "public": "full"
   },
   {
    "path": "TARGET_DIGEST.txt",
    "size": 486,
-   "sha256": "cc502cd60a8023f0710d59c876edd60267aa6e55e82188afa561ededb466b052",
+   "sha256": "b35c197e3707e837525b549d3883ac71e68d25137a87a9de2f24c96e51a711c7",
    "lines": 9,
    "public": "full"
   },
@@ -168,21 +168,21 @@
   {
    "path": "docs/PROVENANCE.md",
    "size": 2559,
-   "sha256": "7e538acfc34c32bb4ac7f2625abc2bbc0366a18038048f5f9dc7e1a861e3c0e0",
+   "sha256": "0f8607407bd44efcf03ab9c59c214855bbf294ba847d9dfda78fd04ca387815b",
    "lines": 36,
    "public": "account"
   },
   {
    "path": "docs/REBUILD.md",
    "size": 6128,
-   "sha256": "4fba6cc3e3610ddca9f08681d4f76bb20b6f3b091c6c24d8ea4a880b54daaa23",
+   "sha256": "4d3a6fcfd36289e66ad1b1da77c1853fa5193f3d849122f3f02e3316ecc1d5e6",
    "lines": 62,
    "public": "account"
   },
   {
    "path": "docs/VERIFY.md",
    "size": 2010,
-   "sha256": "5450f41978014b83e26c6126651597eba92a180f466bd44afc402ead0bfef22d",
+   "sha256": "9d6b8cff7e6a6d692136be072e655127c418ad1b520b07510aeb8182af691a20",
    "lines": 34,
    "public": "account"
   },
@@ -195,8 +195,8 @@
   },
   {
    "path": "docs/provenance/BUILD_RECIPE.json",
-   "size": 4839,
-   "sha256": "43bd2cc70169a0e14de3d69bacf978c6e079209c2e397bf3216286f00d2b43e6",
+   "size": 4842,
+   "sha256": "4f39b0fe23f1bdf10ad24961aa2e7603d8a62a1f2519e46391c38f2680faa960",
    "lines": 49,
    "public": "account"
   },
@@ -230,15 +230,15 @@
   },
   {
    "path": "docs/provenance/TOOLCHAIN.lock",
-   "size": 4863,
-   "sha256": "01d8a249c6c7221cab45754e3f42ce05ff7ec91f3614b6377b2b227ef34023fe",
+   "size": 4866,
+   "sha256": "b0c165c1ad231f4f66f4bcb83125a6cb0a1e0eacbc8991c10f71ff6d557b060a",
    "lines": 94,
    "public": "account"
   },
   {
    "path": "rebuild.json",
    "size": 1251,
-   "sha256": "bb5313d23c8a25cc0382c57153bc417a600c10f83e31c9dd7ccb709b8bdb5ad2",
+   "sha256": "2fcb1f6a6364fe94eb6681472133b8577841c9e4740f913ed8ee1ed62644ea17",
    "lines": 31,
    "public": "account"
   },
@@ -254,19 +254,19 @@
  "kit_adds": {
   "bases": {
    "files": 5,
-   "bytes": 29797378
+   "bytes": 29799382
   },
   "docs": {
    "files": 7003,
-   "bytes": 105203556
+   "bytes": 105200431
   },
   "toolchain": {
    "files": 1,
    "bytes": 111529472
   },
   "vendored": {
-   "files": 7051,
-   "bytes": 207641618
+   "files": 7033,
+   "bytes": 197810660
   }
  },
  "redacted_files": 0

@@ -1,9 +1,9 @@
 {
   "bases": [
     {
-      "digest": "sha256:b7521181b30c566b297c6b60a0a59124213353c05552c67c76285ffef2866486",
-      "layout": "bases/ubuntu_24.04_261d8cb462e9.oci",
-      "ref": "ubuntu:24.04@sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2"
+      "digest": "sha256:2cdbdced2e493da98397988c0b9d4da21e8d4e4294a9bda51ee17d2df95e246a",
+      "layout": "bases/ubuntu_24.04_71ce974fca84.oci",
+      "ref": "ubuntu:24.04@sha256:71ce974fca8456629225ce15108a7d8907a5a24da3afc1d45936d043dbf0d8eb"
     }
   ],
   "engine": {
@@ -16,16 +16,16 @@
     "context": ".",
     "dockerfile": "Dockerfile.offline.pinned",
     "mtime_policy": "clamp",
-    "source_date_epoch": 1797082043,
-    "tree_hash": "sha256:a3f63081cca4faaaeed10ae63c8823afd488c9fafca72fea416f4dc03873390c"
+    "source_date_epoch": 1797396556,
+    "tree_hash": "sha256:dc9a1c86eaf7a92815877abbb464a7afd1c3be1d436ad51d86611ea306112f86"
   },
   "probe": {
     "skip": "this image is a language runtime with no long-running service; the digest match above proves the rebuild, and `docker run --rm <image> perl -v` runs it"
   },
   "schema": "readystack-rebuild-bundle/v0.1",
   "subject": {
-    "config_digest": "sha256:43214131e9f0b4ca8fcadcbeff6baf5d758985f136fef0e37912d930252c372d",
-    "image_manifest_digest": "sha256:ce16d08631fc725d85240310a27ea19b7b8cedb038c583e4a4a34468a7d8b50b",
-    "name": "docker.io/readystack/perl:5.44.0-CE-ubuntu24.04-r8"
+    "config_digest": "sha256:81a6b8b603752fc2a6c91dc423cc2dbcc8e36856533f33adfec758d02d7658b1",
+    "image_manifest_digest": "sha256:ae4cfd6db13d6eaaa64baf59069eb6ffd0ef611316f2b790d792e001021f72db",
+    "name": "docker.io/readystack/perl:5.44.0-CE-ubuntu24.04-r9"
   }
 }
