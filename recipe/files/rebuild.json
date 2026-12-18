@@ -16,16 +16,16 @@
     "context": ".",
     "dockerfile": "Dockerfile.offline.pinned",
     "mtime_policy": "clamp",
-    "source_date_epoch": 1797530510,
-    "tree_hash": "sha256:5a0d6f618475fbb16620f703c1d38400a0dbeea72afb4c7c3c58d528a7c85429"
+    "source_date_epoch": 1797607307,
+    "tree_hash": "sha256:5cb11c082f6330cb39f9db613017f9a01074c4e88d883158640e96578f037c12"
   },
   "probe": {
     "skip": "this image is a language runtime with no long-running service; the digest match above proves the rebuild, and `docker run --rm <image> perl -v` runs it"
   },
   "schema": "readystack-rebuild-bundle/v0.1",
   "subject": {
-    "config_digest": "sha256:be049778dd8c95ca7fbb3ceda7e149be47f3446f887b12b5f4c3abd13e84d354",
-    "image_manifest_digest": "sha256:46c0481fd6ca923db1de75d1a5818331e9c1116bc1f883980e87df4b87467fef",
-    "name": "docker.io/readystack/perl:5.44.0-CE-ubuntu24.04-r10"
+    "config_digest": "sha256:30eb833079cb0d310002588379c2a2ed610f88f213a103ee4b7aaa46588bbac6",
+    "image_manifest_digest": "sha256:cc619175ace8ddd61814a0a1cc3e4be4ad97d6e6c4ffd07a22683d7cff2b3031",
+    "name": "docker.io/readystack/perl:5.44.0-CE-ubuntu24.04-r11"
   }
 }

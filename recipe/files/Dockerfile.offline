@@ -10,7 +10,7 @@ RUN --mount=type=bind,source=vendored/build-debs,target=/tmp/bdebs \
     { [ -z "$bad" ] || { echo "vendored debs not installed at their vendored version:$bad" >&2; false; }; }
 WORKDIR /src
 COPY vendored/perl-src/ .
-ARG SOURCE_DATE_EPOCH=1797530510
+ARG SOURCE_DATE_EPOCH=1797607307
 ENV SOURCE_DATE_EPOCH=${SOURCE_DATE_EPOCH}
 RUN printf "cf_time='%s'\n" "$(LC_ALL=C date -u -d @$SOURCE_DATE_EPOCH)" > config.over && sh Configure -des -Dprefix=/opt/perl -Dvendorprefix=/opt/perl -Duseshrplib -Dman1dir=none -Dman3dir=none -Dcf_by=readystack -Dcf_email=root@localhost -Dperladmin=root@localhost -Dmyhostname=localhost -Dmydomain=.localdomain -Dmyuname=linux -Dosvers=generic
 RUN make -j"$(nproc)"
@@ -28,7 +28,7 @@ RUN --mount=type=bind,source=vendored/debs,target=/tmp/debs \
     { [ -z "$bad" ] || { echo "vendored debs not installed at their vendored version:$bad" >&2; false; }; } && \
     rm -rf /var/lib/apt/lists/* \
            /var/log/dpkg.log /var/log/alternatives.log /var/log/apt /var/cache/ldconfig/aux-cache /var/cache/fontconfig
-ARG SOURCE_DATE_EPOCH=1797530510
+ARG SOURCE_DATE_EPOCH=1797607307
 RUN groupadd -r perl && useradd -r -g perl -d /home/perl -m perl && \
     mkdir -p /home/perl/perl5 && chown -R perl:perl /home/perl/perl5 && \
     : "${SOURCE_DATE_EPOCH:?SOURCE_DATE_EPOCH must be set for a reproducible build}" && \
@@ -39,7 +39,7 @@ LABEL org.opencontainers.image.licenses="Artistic-1.0-Perl OR GPL-1.0-or-later"
 LABEL org.opencontainers.image.title="Perl"
 LABEL org.opencontainers.image.source="https://github.com/readystack-dev/perl"
 LABEL org.opencontainers.image.description="Perl 5.44.0 language runtime, built from source, non-root"
-LABEL org.opencontainers.image.version="5.44.0-CE-ubuntu24.04-r10"
+LABEL org.opencontainers.image.version="5.44.0-CE-ubuntu24.04-r11"
 LABEL org.opencontainers.image.revision="e634cc838fb1785dfafb5d13b52807ea16b5c52c"
 LABEL readystack.upstream.source="https://github.com/Perl/perl5"
 LABEL org.opencontainers.image.url="https://readystack.dev/products/perl"
