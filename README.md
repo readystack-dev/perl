@@ -2,17 +2,15 @@
 
 **Stable, Open-source Releases, Automated** · [readystack.dev](https://readystack.dev)
 
-[![Docker Hub](https://img.shields.io/badge/Docker%20Hub-readystack%2Fperl-2496ED?logo=docker&logoColor=white)](https://hub.docker.com/r/readystack/perl) [![Docker pulls](https://img.shields.io/docker/pulls/readystack/perl)](https://hub.docker.com/r/readystack/perl) [![Grade at release](https://img.shields.io/badge/grade%20at%20release-A%20%2894%25%29-2ea44f)](https://readystack.dev/products/perl) [![Signed: cosign](https://img.shields.io/badge/signed-cosign-2ea44f)](https://readystack.dev/keys/cosign.pub) ![SBOM: SPDX](https://img.shields.io/badge/SBOM-SPDX-2ea44f) ![Provenance: SLSA v1](https://img.shields.io/badge/provenance-SLSA%20v1-2ea44f) ![Offline rebuild: verified](https://img.shields.io/badge/offline%20rebuild-verified-2ea44f)
+[![Docker Hub](https://img.shields.io/badge/Docker%20Hub-readystack%2Fperl-2496ED?logo=docker&logoColor=white)](https://hub.docker.com/r/readystack/perl) [![Docker pulls](https://img.shields.io/docker/pulls/readystack/perl)](https://hub.docker.com/r/readystack/perl)
 
 # Perl: ReadyStack build kit
 
-The offline build kit for the Docker image `readystack/perl:5.44.0-CE-ubuntu24.04-r11`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
+The offline build kit for the Docker image `readystack/perl:5.44.0-CE-ubuntu24.04-r12`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
 
-- Release: [5.44.0-CE-ubuntu24.04-r11](https://github.com/readystack-dev/perl/releases/tag/5.44.0-CE-ubuntu24.04-r11)
-- Image: [`docker.io/readystack/perl:5.44.0-CE-ubuntu24.04-r11`](https://hub.docker.com/r/readystack/perl/tags), manifest digest `sha256:cc619175ace8ddd61814a0a1cc3e4be4ad97d6e6c4ffd07a22683d7cff2b3031`
+- Release: [5.44.0-CE-ubuntu24.04-r12](https://github.com/readystack-dev/perl/releases/tag/5.44.0-CE-ubuntu24.04-r12)
+- Image: [`docker.io/readystack/perl:5.44.0-CE-ubuntu24.04-r12`](https://hub.docker.com/r/readystack/perl/tags), manifest digest `sha256:6f59f30fefbb848ae5c6b52dad449df28d895198d6423970eb2f3f7063fb1e69`
 - Product page: https://readystack.dev/products/perl
-- Source and build recipe: https://readystack.dev/products/perl/recipe
-- Build trail: https://readystack.dev/products/perl/trail/5.44.0-CE-ubuntu24.04-r11
 - Defects: this repository's Issues (defects recorded from 25 November 2026 on) and https://readystack.dev/defects.html?product=perl
 
 ## The image
@@ -29,23 +27,11 @@ A typical use: An administrator needs to pull errors out of large server logs ev
 
 From the upstream project's own description: https://www.perl.org/about.html, https://github.com/Perl/perl5.
 
-## This release
-
-- Docker Scout policy grade at release: **A** (94%), graded 2026-12-18 with `docker scout policy` (CLI 1.26.0, docker-default configuration).
-  - Docker Scout counts 85 packages with copyleft licences (GPL, LGPL, MPL), all of them operating-system packages (it counts only packages whose licence it can read; the SBOM lists every component).
-- Signed with ReadyStack's release key (fingerprint `04daa92344a52dbc`): https://readystack.dev/keys/cosign.pub.
-- Runs as a non-root user (`perl`).
-- Attestations on the image: an SPDX SBOM and SLSA provenance v1.
-- Rebuilt from this kit with network egress blocked on 2026-12-18; the rebuilt image digest is the published one.
-- Base: Ubuntu 24.04.
-
-The current grade, measured again every day, is on https://readystack.dev/products/perl.
-
 Perl is distributed under its upstream licence (Artistic-1.0-Perl OR GPL-1.0-or-later); the kit contains upstream's source under that licence, and each vendored component under its own.
 
 ## Download
 
-From the [5.44.0-CE-ubuntu24.04-r11 release](https://github.com/readystack-dev/perl/releases/tag/5.44.0-CE-ubuntu24.04-r11): `ReadyStack-perl-5.44.0-CE-ubuntu24.04-r11.tar.gz` (269.9 MB), SHA-256 `d3bdbc19b559f59e15b5bee6af564079d8aac901f8e610172c24815feacd96d3`.
+From the [5.44.0-CE-ubuntu24.04-r12 release](https://github.com/readystack-dev/perl/releases/tag/5.44.0-CE-ubuntu24.04-r12): `ReadyStack-perl-5.44.0-CE-ubuntu24.04-r12.tar.gz` (277.5 MB), SHA-256 `156821d041617e7945846c18ab0eb4c4d90c610d7fe87fd19963f9d84d018b56`.
 
 ```sh
 sha256sum --check --ignore-missing SHA256SUMS
@@ -57,18 +43,18 @@ The rebuild statement is signed with the ReadyStack release key. Check the signa
 
 ```sh
 cosign verify-blob --key https://readystack.dev/keys/cosign.pub \
-  --bundle ReadyStack-perl-5.44.0-CE-ubuntu24.04-r11.rebuild.json.sigstore ReadyStack-perl-5.44.0-CE-ubuntu24.04-r11.rebuild.json
+  --bundle ReadyStack-perl-5.44.0-CE-ubuntu24.04-r12.rebuild.json.sigstore ReadyStack-perl-5.44.0-CE-ubuntu24.04-r12.rebuild.json
 ```
 
 Unpack with `-p` so file modes are kept, then follow the kit's own README.md and docs/REBUILD.md:
 
 ```sh
-tar -xpzf ReadyStack-perl-5.44.0-CE-ubuntu24.04-r11.tar.gz
-cd 5.44.0-CE-ubuntu24.04-r11
+tar -xpzf ReadyStack-perl-5.44.0-CE-ubuntu24.04-r12.tar.gz
+cd 5.44.0-CE-ubuntu24.04-r12
 less README.md docs/REBUILD.md
 ```
 
-The build trail (`ReadyStack-perl-5.44.0-CE-ubuntu24.04-r11.trail.json`, signed the same way, and its Markdown copy) records how this release was built and checked.
+The build trail (`ReadyStack-perl-5.44.0-CE-ubuntu24.04-r12.trail.json`, signed the same way, and its Markdown copy) records how this release was built and checked.
 
 ## This repository
 
